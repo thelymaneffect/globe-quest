@@ -103,7 +103,7 @@
   };
 
   /* ---------------- helpers ---------------- */
-  // a photo next to the words (always shown) — animals, birds, flowers and types of land
+  // a photo next to the words (always shown) — animals, birds, flowers, and types of land
   const placePic = (c, cls = 'pic') => { const f = window.PLACE_PICS && window.PLACE_PICS[(M && M.key === 'us' ? 'us:' : 'w:') + c]; return f ? `<img class="${cls}" src="${f}" alt="" loading="lazy">` : ''; };
   const pic = (name, cls = 'pic') => { const f = window.PICS && window.PICS[name]; return f ? `<img class="${cls}" src="${f}" alt="${String(name).replace(/"/g, '')}" loading="lazy">` : ''; };
   const info = (c) => M.info()[c];
@@ -289,7 +289,7 @@
       c.squareUrl && `<a class="btn pay square" href="${esc(c.squareUrl)}" target="_blank" rel="noopener">Give with Square</a>`].filter(Boolean).join('');
     openModal(`<h3 class="mtitle">💛 Support Lyman Learning</h3><div class="support-msg">${paras}<p class="signoff">${sign}</p></div>
       <div class="pay-row">${btns || '<p class="small center">Donation links coming soon!</p>'}</div>
-      ${navigator.onLine ? '' : '<p class="small center" style="margin-top:10px">✈️ You’re offline right now — donating needs the internet, so you can do it later.</p>'}`);
+      ${navigator.onLine ? '' : '<p class="small center" style="margin-top:10px">✈️ You are offline right now. Donating needs the internet, so you can do it later.</p>'}`);
   }
   function showRequest() {
     openModal(`<h3 class="mtitle">💡 Request a New Game</h3>
@@ -297,7 +297,7 @@
         <label for="reqIdea">What game would you like us to make?</label>
         <textarea id="reqIdea" name="idea" rows="4" maxlength="2000" required placeholder="Tell us your idea…"></textarea>
         <label for="reqEmail">Your email <span class="opt">(optional)</span></label>
-        <p class="hint">If we have questions about the details, we can email you so we design it just the way you like. Or stay anonymous and we’ll use our creativity!</p>
+        <p class="hint">If we have questions about the details, we can email you, so we can design it just the way you like. Or stay anonymous, and we will use our creativity!</p>
         <input id="reqEmail" name="email" type="email" maxlength="200" placeholder="you@example.com" autocomplete="email">
         <div id="reqMsg" class="req-msg"></div>
         <div class="btn-row"><button class="btn ghost" type="button" data-close>Cancel</button><button class="btn go" type="submit" id="reqSend">Send my idea</button></div>
@@ -308,8 +308,8 @@
       if (!idea) return;
       const key = cfg().web3formsKey;
       const url = key ? 'https://api.web3forms.com/submit' : cfg().requestFormEndpoint;
-      if (!url) { msg.textContent = 'Sorry — this form isn’t connected yet. Please check back soon!'; return; }
-      if (!navigator.onLine) { msg.textContent = 'You’re offline (airplane mode). Please send your idea next time you’re connected to the internet!'; return; }
+      if (!url) { msg.textContent = 'Sorry — this form is not connected yet. Please check back soon!'; return; }
+      if (!navigator.onLine) { msg.textContent = 'You are offline (airplane mode). Please send your idea next time you are connected to the internet!'; return; }
       $('#reqSend').disabled = true; msg.textContent = 'Sending…';
       try {
         const body = key ? { access_key: key, subject: 'New game request (Lyman Learning)', from_name: 'Lyman Learning game request', idea }
@@ -319,7 +319,7 @@
         if (!res.ok) throw new Error('send failed');
         $('#reqForm').innerHTML = '<div class="req-done">🎉 Thank you! We got your idea.</div><div class="btn-row"><button class="btn gold" type="button" data-close>Close</button></div>';
         card.querySelectorAll('[data-close]').forEach((x) => x.addEventListener('click', closeModal));
-      } catch (err) { msg.textContent = 'Hmm, that didn’t send. Please try again in a minute.'; $('#reqSend').disabled = false; }
+      } catch (err) { msg.textContent = 'Hmm, that did not send. Please try again in a minute.'; $('#reqSend').disabled = false; }
     };
   }
   async function showCredits() {
@@ -534,7 +534,7 @@
     const on = settings.cats;
     el.innerHTML = `<div class="lvl-title">🧠 Brain Boost questions — pick any topics</div>
       <div class="cat-chips">${Object.entries(CATS).map(([k, v]) => `<button data-c="${k}" class="${on.includes(k) ? 'on' : ''}" aria-pressed="${on.includes(k)}">${on.includes(k) ? '✓ ' : ''}${v.label}</button>`).join('')}</div>
-      <div class="lvl-desc">${on.length ? 'Listed from easiest to hardest. Where in the World = continents, hemispheres and compass directions. Land &amp; Nature = deserts, rainforests, mountains, climate and animals.' : 'No topics picked: no questions, and the wheel stays at 50%.'}</div>`;
+      <div class="lvl-desc">${on.length ? 'Listed from easiest to hardest. Where in the World = continents, hemispheres, and compass directions. Land &amp; Nature = deserts, rainforests, mountains, climate, and animals.' : 'No topics picked: no questions, and the wheel stays at 50%.'}</div>`;
     el.querySelectorAll('button').forEach((b) => b.onclick = () => {
       const k = b.dataset.c; settings.cats = on.includes(k) ? on.filter((x) => x !== k) : [...on, k];
       saveSettings(); sfx.click(); renderLevelPicker(el);
@@ -839,6 +839,14 @@
   $('#btnSound').onclick = () => { settings.sound = !settings.sound; saveSettings(); updateSoundBtn(); sfx.click(); };
   updateSoundBtn();
   $('#btnPassport').onclick = () => { sfx.click(); showPassport(); };
+  // our logo goes to the Lyman Learning home page. In the middle of a game it saves and checks first
+  document.querySelectorAll('.home-link,.hud-home').forEach((a) => { a.onclick = (e) => {
+    if (!navigator.onLine) { e.preventDefault(); openModal('<h3 class="mtitle">No internet right now</h3><p class="center">The Lyman Learning home page needs the internet, but you can keep playing here!</p><div class="btn-row"><button class="btn gold" data-close>▶ Keep playing</button></div>'); return; }
+    if (a.id !== 'hudHome' || exploring()) return;
+    e.preventDefault();
+    openModal('<h3 class="mtitle">Leave the game?</h3><p class="center">This goes to the Lyman Learning home page. Your game is saved, so you can come back to it.</p><div class="btn-row"><button class="btn gold" data-close>▶ Keep playing</button><button class="btn ghost" id="goSite">Go to the home page</button></div>');
+    $('#goSite').onclick = () => { save(); location.href = a.href; };
+  }; });
   $('#btnMenu').onclick = () => { sfx.click(); showMenu(); };
 
   function showMenu() {

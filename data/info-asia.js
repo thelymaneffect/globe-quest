@@ -67,10 +67,10 @@ KH:["Cambodia","Phnom Penh","Khmer","English, French","Sua s’dei (Khmer)",17.5
 CN:["China","Beijing","Mandarin Chinese","Cantonese, Wu, Min, Tibetan, Uyghur","Nǐ hǎo (Mandarin)",1410,[
  "The Great Wall of China stretches thousands of miles across northern China.",
  "Giant pandas live in the wild only in the mountains of central China.",
- "Paper, the compass, gunpowder and printing were all invented in ancient China.",
+ "Paper, the compass, gunpowder, and printing were all invented in ancient China.",
  "The Terracotta Army is about 8,000 life-size clay soldiers made to guard an emperor’s tomb.",
  "The Three Gorges Dam on the Yangtze River is the largest power station in the world.",
- "Chinese New Year is celebrated with dragon dances, lanterns and red envelopes.",
+ "Chinese New Year is celebrated with dragon dances, lanterns, and red envelopes.",
  "The Forbidden City in Beijing was home to Chinese emperors for about 500 years."]],
 CY:["Cyprus","Nicosia","Greek and Turkish","English","Yia sou (Greek)",1.4,[
  "Cyprus is the third-largest island in the Mediterranean Sea.",
@@ -91,9 +91,9 @@ IN:["India","New Delhi","Hindi and English","Bengali, Telugu, Marathi, Tamil, an
  "The Taj Mahal was built by Emperor Shah Jahan in memory of his wife.",
  "The number zero as we use it was developed by ancient Indian mathematicians.",
  "Chess is believed to have started in India.",
- "Diwali, the Festival of Lights, is celebrated with lamps, sweets and fireworks.",
+ "Diwali, the Festival of Lights, is celebrated with lamps, sweets, and fireworks.",
  "India has 22 official languages listed in its constitution.",
- "Bengal tigers, Asian elephants and one-horned rhinos all live in India."]],
+ "Bengal tigers, Asian elephants, and one-horned rhinos all live in India."]],
 ID:["Indonesia","Jakarta (a new capital, Nusantara, is being built)","Indonesian","Javanese, Sundanese, and over 700 others","Halo (Indonesian)",281,[
  "Indonesia is made of over 17,000 islands — the largest island country in the world.",
  "Komodo dragons, the world’s largest lizards, live on a few Indonesian islands.",
@@ -118,7 +118,7 @@ IQ:["Iraq","Baghdad","Arabic and Kurdish","Turkmen, Syriac","Marhaba (Arabic)",4
  "The marshes of southern Iraq are home to people who build houses from reeds."]],
 IL:["Israel","Jerusalem (most embassies are in Tel Aviv)","Hebrew","Arabic, Russian, English","Shalom (Hebrew)",10,[
  "The Dead Sea is the lowest place on land on Earth, and it’s so salty you float easily.",
- "Jerusalem is a holy city for Jews, Christians and Muslims.",
+ "Jerusalem is a holy city for Jews, Christians, and Muslims.",
  "The Dead Sea Scrolls, some of the oldest Bible manuscripts, were found in caves nearby.",
  "Masada is an ancient fortress on top of a cliff overlooking the Dead Sea.",
  "Modern Hebrew is an ancient language that was brought back into everyday use.",
@@ -129,7 +129,7 @@ JP:["Japan","Tokyo","Japanese","Ainu, Ryukyuan languages","Konnichiwa (Japanese)
  "Japan’s bullet trains (Shinkansen) can travel over 300 km/h (186 mph).",
  "Cherry blossom season is celebrated with picnics called hanami.",
  "Greater Tokyo is one of the largest metropolitan areas in the world, with about 37 million people.",
- "Sushi, origami and haiku poems all come from Japan.",
+ "Sushi, origami, and haiku poems all come from Japan.",
  "Snow monkeys in Japan relax in hot springs during the winter."]],
 JO:["Jordan","Amman","Arabic","English","Marhaba (Arabic)",11.5,[
  "Petra is an ancient city carved right into pink sandstone cliffs.",
@@ -193,7 +193,7 @@ MN:["Mongolia","Ulaanbaatar","Mongolian","Kazakh, Russian","Sain baina uu (Mongo
  "Many Mongolians live in round felt tents called gers.",
  "Ulaanbaatar is the coldest capital city in the world.",
  "Many dinosaur fossils and eggs have been found in the Gobi Desert.",
- "The Naadam festival features wrestling, horse racing and archery."]],
+ "The Naadam festival features wrestling, horse racing, and archery."]],
 MM:["Myanmar","Naypyidaw","Burmese","Shan, Karen, Kachin","Mingalaba (Burmese)",54,[
  "Bagan has over 2,000 ancient temples and pagodas spread across a plain.",
  "The Shwedagon Pagoda in Yangon is covered in gold.",
@@ -228,7 +228,7 @@ PK:["Pakistan","Islamabad","Urdu and English","Punjabi, Pashto, Sindhi, Saraiki"
  "The Karakoram Highway is one of the highest paved roads in the world.",
  "The Badshahi Mosque in Lahore is one of the largest mosques in the world.",
  "Cricket is the most popular sport in Pakistan.",
- "Pakistani truck art covers trucks in bright paintings, mirrors and decorations."]],
+ "Pakistani truck art covers trucks in bright paintings, mirrors, and decorations."]],
 PS:["Palestine","Ramallah (administrative); East Jerusalem is claimed as capital","Arabic","Hebrew, English","Marhaba (Arabic)",5.5,[
  "Jericho is one of the oldest cities in the world, lived in for over 10,000 years.",
  "Bethlehem is the birthplace of Jesus according to the Bible, and the Church of the Nativity is a UNESCO site.",
@@ -257,7 +257,7 @@ SA:["Saudi Arabia","Riyadh","Arabic","English","Marhaba (Arabic)",35,[
  "Hegra (Al-Ula) has huge tombs carved into rock by the same people who built Petra.",
  "Dates are an important food, and Saudi Arabia grows hundreds of kinds.",
  "Saudi Arabia has some of the largest oil reserves on Earth."]],
-SG:["Singapore","Singapore (city-state)","English, Malay, Mandarin and Tamil","","Hello / Selamat datang (Malay)",6,[
+SG:["Singapore","Singapore (city-state)","English, Malay, Mandarin, and Tamil","","Hello / Selamat datang (Malay)",6,[
  "Singapore is a city-state — the city and the country are the same place.",
  "Gardens by the Bay has giant “Supertrees” that light up at night.",
  "Singapore has four official languages.",
@@ -315,7 +315,7 @@ TL:["Timor-Leste","Dili","Tetum and Portuguese","Indonesian, English","Bondia (T
  "“Timor” comes from the word for “east” in Malay."]],
 TR:["Türkiye (Turkey)","Ankara","Turkish","Kurdish, Arabic","Merhaba (Turkish)",86,[
  "Istanbul is the only major city in the world that sits on two continents, Europe and Asia.",
- "Hagia Sophia has been a church, a mosque and a museum over its 1,500-year history.",
+ "Hagia Sophia has been a church, a mosque, and a museum over its 1,500-year history.",
  "Cappadocia is famous for “fairy chimney” rock towers and hot-air balloons.",
  "Göbekli Tepe has stone pillars about 11,000 years old — older than Stonehenge.",
  "Pamukkale has white terraces of mineral pools that look like snow.",
@@ -332,7 +332,7 @@ UZ:["Uzbekistan","Tashkent","Uzbek","Russian, Tajik","Assalomu alaykum (Uzbek)",
  "Registan Square is surrounded by three giant buildings covered in blue tiles.",
  "Uzbekistan is one of only two “doubly landlocked” countries — surrounded only by landlocked countries.",
  "Plov, rice cooked with meat and carrots, is the national dish.",
- "Bukhara and Khiva have old towns full of mosques, minarets and madrasas.",
+ "Bukhara and Khiva have old towns full of mosques, minarets, and madrasas.",
  "The Aral Sea, on the border, has shrunk dramatically since the 1960s."]],
 VN:["Vietnam","Hanoi","Vietnamese","English, Khmer, Chinese","Xin chào (Vietnamese)",101,[
  "Hạ Long Bay has around 1,600 limestone islands rising from emerald water.",

@@ -21,7 +21,7 @@ BS:["The Bahamas","Nassau","English","Bahamian Creole","Hello (English)",0.4,[
  "Dean’s Blue Hole is one of the deepest underwater sinkholes in the world.",
  "Christopher Columbus first landed in the Americas in the Bahamas in 1492.",
  "Pink flamingos are the national bird.",
- "Junkanoo is a big street parade with costumes, cowbells and drums."]],
+ "Junkanoo is a big street parade with costumes, cowbells, and drums."]],
 BB:["Barbados","Bridgetown","English","Bajan Creole","Hello (English)",0.28,[
  "Barbados became a republic in 2021 and no longer has the British monarch as head of state.",
  "Pop star Rihanna was born in Barbados.",
@@ -64,11 +64,11 @@ CL:["Chile","Santiago","Spanish","Mapudungun, Quechua, Aymara","Hola (Spanish)",
  "The Atacama Desert is the driest non-polar desert in the world.",
  "Easter Island, with its giant moai statues, belongs to Chile.",
  "Chile’s clear skies make it home to many of the world’s biggest telescopes.",
- "Torres del Paine has granite towers, glaciers and wild guanacos.",
+ "Torres del Paine has granite towers, glaciers, and wild guanacos.",
  "Chile has around 90 volcanoes that could erupt."]],
 CO:["Colombia","Bogotá","Spanish","Wayuu, Creole, and about 65 Indigenous languages","Hola (Spanish)",53,[
  "Colombia has more kinds of birds than any other country.",
- "Caño Cristales is called the “River of Five Colors” because of red, yellow, green, blue and black plants and rocks.",
+ "Caño Cristales is called the “River of Five Colors” because of red, yellow, green, blue, and black plants and rocks.",
  "Colombia is one of the world’s top producers of coffee and of emeralds.",
  "The Salt Cathedral of Zipaquirá is a church built inside a salt mine.",
  "Colombia is the only South American country with coasts on both the Pacific Ocean and the Caribbean Sea.",
@@ -77,8 +77,8 @@ CR:["Costa Rica","San José","Spanish","Mekatelyu, Bribri","Hola (Spanish)",5.2,
  "Costa Rica got rid of its army in 1948.",
  "Costa Rica is home to about 5 percent of all the world’s plant and animal species.",
  "About a quarter of Costa Rica is protected in national parks and reserves.",
- "“Pura vida,” meaning “pure life,” is a favorite saying used as hello, goodbye and thank you.",
- "Sloths, toucans and red-eyed tree frogs live in Costa Rica’s forests.",
+ "“Pura vida,” meaning “pure life,” is a favorite saying used as hello, goodbye, and thank you.",
+ "Sloths, toucans, and red-eyed tree frogs live in Costa Rica’s forests.",
  "Arenal Volcano is a cone-shaped volcano with hot springs nearby."]],
 CU:["Cuba","Havana","Spanish","","Hola (Spanish)",11,[
  "Cuba is the largest island in the Caribbean.",
@@ -120,7 +120,7 @@ GD:["Grenada","Saint George’s","English","Grenadian Creole","Hello (English)",
  "A nutmeg appears on Grenada’s flag.",
  "Grenada has an underwater sculpture park with statues on the seafloor.",
  "Grand Anse Beach is about 3 km (2 miles) of white sand.",
- "Grenada also grows cinnamon, cloves and cocoa.",
+ "Grenada also grows cinnamon, cloves, and cocoa.",
  "Grand Etang is a lake inside an old volcanic crater."]],
 GT:["Guatemala","Guatemala City","Spanish","K’iche’, Q’eqchi’, and over 20 Mayan languages","Hola (Spanish)",18,[
  "Tikal was one of the largest cities of the ancient Maya.",
@@ -133,7 +133,7 @@ GY:["Guyana","Georgetown","English","Guyanese Creole, Hindi, Indigenous language
  "Guyana is the only country in South America where English is the official language.",
  "Kaieteur Falls is one of the most powerful single-drop waterfalls in the world.",
  "Most of Guyana is covered by rainforest.",
- "Giant river otters, jaguars and the world’s largest water lily live in Guyana.",
+ "Giant river otters, jaguars, and the world’s largest water lily live in Guyana.",
  "Guyana’s name is thought to mean “land of many waters.”",
  "Georgetown’s St. George’s Cathedral is one of the tallest wooden churches in the world."]],
 HT:["Haiti","Port-au-Prince","Haitian Creole and French","","Bonjou (Haitian Creole)",11.8,[
@@ -147,7 +147,7 @@ HN:["Honduras","Tegucigalpa","Spanish","Garifuna, English Creole, Miskito","Hola
  "Copán is an ancient Maya city famous for carved stone monuments.",
  "The Bay Islands are part of the second-largest barrier reef in the world.",
  "The scarlet macaw is the national bird.",
- "The Garifuna people have their own language, music and dance.",
+ "The Garifuna people have their own language, music, and dance.",
  "La Mosquitia is one of the largest rainforests in Central America.",
  "Honduras grows lots of bananas and coffee."]],
 JM:["Jamaica","Kingston","English","Jamaican Patois","Wah gwaan (Jamaican Patois)",2.8,[
@@ -160,7 +160,7 @@ JM:["Jamaica","Kingston","English","Jamaican Patois","Wah gwaan (Jamaican Patois
 MX:["Mexico","Mexico City","Spanish","Nahuatl, Maya, and about 68 Indigenous languages","Hola (Spanish)",131,[
  "Mexico has the largest Spanish-speaking population in the world.",
  "Chichén Itzá’s pyramid, El Castillo, is one of the New Seven Wonders of the World.",
- "Chocolate, chili peppers and corn were first grown in Mexico.",
+ "Chocolate, chili peppers, and corn were first grown in Mexico.",
  "Día de los Muertos (Day of the Dead) honors loved ones with colorful altars.",
  "Mexico City was built on the ruins of Tenochtitlan, the Aztec capital, on a lake.",
  "Monarch butterflies fly thousands of miles to spend the winter in Mexico’s forests.",
@@ -191,7 +191,7 @@ PE:["Peru","Lima","Spanish","Quechua, Aymara","Hola (Spanish)",34,[
  "The Nazca Lines are giant drawings in the desert that are best seen from the air.",
  "Peru has thousands of kinds of potatoes.",
  "The Amazon River begins in the mountains of Peru.",
- "Rainbow Mountain has stripes of red, gold and turquoise.",
+ "Rainbow Mountain has stripes of red, gold, and turquoise.",
  "Guinea pigs (cuy) are a traditional food in the Andes."]],
 PR:["Puerto Rico","San Juan","Spanish and English","","Hola (Spanish)",3.2,[
  "Puerto Rico is a U.S. territory, and Puerto Ricans are U.S. citizens.",
@@ -225,7 +225,7 @@ SR:["Suriname","Paramaribo","Dutch","Sranan Tongo, Hindustani, Javanese","Hallo 
  "Suriname is the smallest country in South America.",
  "It is the only country in South America where Dutch is the official language.",
  "More than 90 percent of Suriname is covered by forest.",
- "Suriname has people of African, Indian, Javanese, Chinese and Indigenous heritage.",
+ "Suriname has people of African, Indian, Javanese, Chinese, and Indigenous heritage.",
  "Paramaribo’s wooden colonial buildings are a UNESCO site.",
  "Central Suriname Nature Reserve protects a huge area of untouched rainforest."]],
 TT:["Trinidad and Tobago","Port of Spain","English","Trinidadian Creole, Hindi","Hello (English)",1.4,[
@@ -261,12 +261,12 @@ VE:["Venezuela","Caracas","Spanish","Wayuu, Warao, and over 30 Indigenous langua
 AU:["Australia","Canberra","English","Mandarin, Arabic, Aboriginal languages","G’day (Australian English)",27,[
  "Australia is both a country and a continent.",
  "The Great Barrier Reef is the largest coral reef system in the world.",
- "Kangaroos, koalas and platypuses live in the wild only in Australia.",
+ "Kangaroos, koalas, and platypuses live in the wild only in Australia.",
  "Uluru is a giant red rock sacred to Aboriginal people.",
  "Aboriginal Australians have one of the oldest continuous cultures in the world, over 50,000 years old.",
  "The Sydney Opera House roof looks like giant sails.",
  "Australia has more than 10,000 beaches."]],
-FJ:["Fiji","Suva","English, Fijian and Fiji Hindi","","Bula (Fijian)",0.93,[
+FJ:["Fiji","Suva","English, Fijian, and Fiji Hindi","","Bula (Fijian)",0.93,[
  "Fiji is made of about 330 islands, and about 110 have people living on them.",
  "“Bula!” is a cheerful Fijian greeting that means “life.”",
  "Fiji is famous for its soft coral reefs.",
@@ -274,7 +274,7 @@ FJ:["Fiji","Suva","English, Fijian and Fiji Hindi","","Bula (Fijian)",0.93,[
  "Kava, made from a root, is shared in traditional ceremonies.",
  "The 180° line of longitude passes through Fiji."]],
 KI:["Kiribati","South Tarawa","English and Gilbertese","","Mauri (Gilbertese)",0.13,[
- "Kiribati is the only country in all four hemispheres — north, south, east and west.",
+ "Kiribati is the only country in all four hemispheres — north, south, east, and west.",
  "Kiribati is one of the first countries to start each new day.",
  "Kiritimati (Christmas Island) is one of the largest coral atolls in the world.",
  "Most of Kiribati is only a few meters above sea level.",
@@ -292,7 +292,7 @@ FM:["Micronesia","Palikir","English","Chuukese, Pohnpeian, Kosraean, Yapese","Ka
  "Nan Madol is an ancient city built on small human-made islands of stacked stone.",
  "On Yap, giant stone disks called rai were used as money.",
  "Chuuk Lagoon has dozens of sunken World War II ships.",
- "The country has four states: Yap, Chuuk, Pohnpei and Kosrae.",
+ "The country has four states: Yap, Chuuk, Pohnpei, and Kosrae.",
  "Pohnpei is one of the rainiest places on Earth."]],
 NR:["Nauru","Yaren (no official capital)","Nauruan and English","","Mo yorum (Nauruan)",0.012,[
  "Nauru is the third-smallest country in the world.",
@@ -301,7 +301,7 @@ NR:["Nauru","Yaren (no official capital)","Nauruan and English","","Mo yorum (Na
  "You can drive all the way around Nauru in about 30 minutes.",
  "Much of Nauru was mined for phosphate, used in fertilizer.",
  "Nauru is a single raised coral island."]],
-NZ:["New Zealand","Wellington","English, Māori and NZ Sign Language","","Kia ora (Māori)",5.3,[
+NZ:["New Zealand","Wellington","English, Māori, and NZ Sign Language","","Kia ora (Māori)",5.3,[
  "New Zealand was one of the last major land areas on Earth to be settled by people.",
  "In 1893, New Zealand became the first country where women could vote in national elections.",
  "The kiwi, a bird that can’t fly, is a national symbol.",
@@ -316,7 +316,7 @@ PW:["Palau","Ngerulmud","Palauan and English","Japanese","Alii (Palauan)",0.018,
  "Palau created the world’s first shark sanctuary in 2009.",
  "Ngerulmud is one of the least-populated capitals in the world.",
  "Palau has about 340 islands."]],
-PG:["Papua New Guinea","Port Moresby","Tok Pisin, English and Hiri Motu","and over 800 other languages","Gude (Tok Pisin)",10.3,[
+PG:["Papua New Guinea","Port Moresby","Tok Pisin, English, and Hiri Motu","and over 800 other languages","Gude (Tok Pisin)",10.3,[
  "Papua New Guinea has more languages than any other country — over 800!",
  "Birds of paradise, with amazing feathers, appear on the national flag.",
  "Some parts of the rainforest have never been explored by scientists.",
@@ -351,7 +351,7 @@ TV:["Tuvalu","Funafuti","Tuvaluan and English","","Talofa (Tuvaluan)",0.011,[
  "Tuvalu is made of nine small islands and atolls.",
  "The airport runway in Funafuti is also used as a sports field and gathering place.",
  "Tuvalu is working to create a digital copy of itself because of rising seas."]],
-VU:["Vanuatu","Port Vila","Bislama, English and French","and over 100 local languages","Halo (Bislama)",0.33,[
+VU:["Vanuatu","Port Vila","Bislama, English, and French","and over 100 local languages","Halo (Bislama)",0.33,[
  "Vanuatu has an underwater post office where you can mail waterproof postcards.",
  "Land diving on Pentecost Island, jumping from tall towers with vines on your ankles, inspired bungee jumping.",
  "Mount Yasur is an active volcano that visitors can walk up to see lava bursts.",

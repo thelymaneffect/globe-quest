@@ -320,3 +320,14 @@ p.center{text-align:center}
 @keyframes spinPulse{50%{transform:translate(-50%,-50%) scale(1.08)}}
 @media (prefers-reduced-motion:reduce){.spin-over{animation:none}}
 .chip.say-cap{padding:1px 9px;font-size:13px;margin-left:4px;vertical-align:middle}
+
+/* our logo, top left: goes to the Lyman Learning home page */
+.home-link{display:block;width:max-content;margin:12px 0 0 14px;padding:6px 8px;border-radius:14px}
+.home-link:hover{background:rgba(47,158,152,.14)}
+.home-link img{display:block;height:64px;width:auto}
+.home-link + .title-inner{padding-top:0}
+.hud-home{flex:none;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border-radius:12px}
+.hud-home:hover,.hud-brand:hover{background:rgba(255,255,255,.14)}
+.hud-brand{min-height:44px;border-radius:12px}.hud-brand b{font-weight:600}
+@media (max-width:1100px){.hud-brand b{display:none}.hud-brand{min-width:44px;justify-content:center}}
+@media (max-width:900px){.home-link img{height:52px}}

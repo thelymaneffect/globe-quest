@@ -21,7 +21,7 @@ BJ:["Benin","Porto-Novo (official); Cotonou is the seat of government","French",
  "The Kingdom of Dahomey had a famous army of women warriors called the Agojie.",
  "Pendjari National Park is one of the last places in West Africa where you can see lions and elephants.",
  "Benin celebrates a national Vodun (traditional religion) holiday every year on January 10.",
- "Benin’s flag is green, yellow and red — colors used by many African countries."]],
+ "Benin’s flag is green, yellow, and red — colors used by many African countries."]],
 BW:["Botswana","Gaborone","English and Setswana","Kalanga","Dumela (Setswana)",2.5,[
  "The Okavango Delta is a river that spreads out and floods into the Kalahari Desert instead of reaching the sea.",
  "Botswana has more elephants than any other country in the world.",
@@ -44,7 +44,7 @@ BI:["Burundi","Gitega","Kirundi","French, English, Swahili","Amahoro (Kirundi)",
  "Coffee and tea are Burundi’s most important crops.",
  "Burundi is one of the most crowded countries in Africa for its size."]],
 CM:["Cameroon","Yaoundé","French and English","Fula, Ewondo, and about 250 local languages","Bonjour (French)",29,[
- "Cameroon is nicknamed “Africa in miniature” because it has deserts, rainforests, mountains, savanna and beaches.",
+ "Cameroon is nicknamed “Africa in miniature” because it has deserts, rainforests, mountains, savanna, and beaches.",
  "Mount Cameroon is an active volcano and the highest mountain in West and Central Africa.",
  "In 1990, Cameroon’s soccer team, the Indomitable Lions, became the first African team to reach a World Cup quarterfinal.",
  "People in Cameroon speak around 250 different languages.",
@@ -127,7 +127,7 @@ SZ:["Eswatini","Mbabane (government); Lobamba (royal and legislative)","Swazi an
  "The Umhlanga, or Reed Dance, is a big yearly festival with thousands of dancers.",
  "Sibebe Rock is one of the largest granite domes in the world.",
  "Eswatini is one of the smallest countries in Africa.",
- "Hlane Royal National Park is home to lions, elephants and rhinos."]],
+ "Hlane Royal National Park is home to lions, elephants, and rhinos."]],
 ET:["Ethiopia","Addis Ababa","Amharic","Oromo, Tigrinya, Somali, Afar","Selam (Amharic)",128,[
  "Ethiopia has its own calendar with 13 months, and it runs about 7–8 years behind the calendar most countries use.",
  "The rock-cut churches of Lalibela were carved straight down into solid rock about 800 years ago.",
@@ -140,7 +140,7 @@ GA:["Gabon","Libreville","French","Fang, Myene","Bonjour (French)",2.5,[
  "Almost 90 percent of Gabon is covered by rainforest.",
  "In 2002, Gabon created 13 national parks at once.",
  "In Loango National Park, hippos swim in the ocean waves — they’re nicknamed “surfing hippos.”",
- "Lopé National Park is a UNESCO site with rainforest, savanna and ancient rock carvings.",
+ "Lopé National Park is a UNESCO site with rainforest, savanna, and ancient rock carvings.",
  "Many of Africa’s forest elephants live in Gabon.",
  "At Oklo in Gabon, scientists found natural nuclear reactions that happened underground about 2 billion years ago."]],
 GM:["The Gambia","Banjul","English","Mandinka, Wolof, Fula","Hello (English)",2.8,[
@@ -158,7 +158,7 @@ GH:["Ghana","Accra","English","Akan (Twi), Ewe, Dagbani, Ga","Akwaaba (Twi, “w
  "Ghana is one of the world’s top producers of cocoa, used to make chocolate.",
  "Kakum National Park has a canopy walkway of rope bridges high in the rainforest treetops."]],
 GN:["Guinea","Conakry","French","Fula (Pular), Maninka, Susu","Bonjour (French)",14.5,[
- "Guinea is called the “water tower of West Africa” because the Niger, Senegal and Gambia rivers all begin there.",
+ "Guinea is called the “water tower of West Africa” because the Niger, Senegal, and Gambia rivers all begin there.",
  "Mount Nimba Strict Nature Reserve is a UNESCO site home to rare toads and chimpanzees.",
  "Guinea has the largest reserves of bauxite (used to make aluminum) in the world.",
  "The Fouta Djallon highlands have green plateaus and many waterfalls.",
@@ -196,7 +196,7 @@ LS:["Lesotho","Maseru","Sesotho and English","Zulu, Xhosa","Lumela (Sesotho)",2.
 LR:["Liberia","Monrovia","English","Kpelle, Bassa, Liberian English","Hello (English)",5.5,[
  "Liberia was founded in the 1820s as a home for freed African Americans.",
  "The capital, Monrovia, is named after U.S. President James Monroe.",
- "Liberia’s flag looks a lot like the U.S. flag but has only one star.",
+ "Liberia’s flag looks a lot like the U.S. flag, but has only one star.",
  "Liberia became independent in 1847, making it Africa’s oldest republic.",
  "Rare pygmy hippos live in Liberia’s rainforests.",
  "Soccer star George Weah, a world player of the year, later became Liberia’s president."]],
@@ -219,7 +219,7 @@ MW:["Malawi","Lilongwe","English and Chichewa","Tumbuka, Yao","Moni (Chichewa)",
  "Lake Malawi has more kinds of fish than any other lake in the world — hundreds of colorful cichlids.",
  "Lake Malawi covers about one-fifth of the country.",
  "Mount Mulanje rises steeply out of the plains and is often covered in clouds.",
- "Liwonde National Park is home to elephants, hippos and rhinos.",
+ "Liwonde National Park is home to elephants, hippos, and rhinos.",
  "Tea is grown on large estates in southern Malawi."]],
 ML:["Mali","Bamako","Bambara","French, Fula, Songhay, Tamasheq","I ni ce (Bambara)",23,[
  "Timbuktu was once a great center of learning, with libraries full of handwritten books.",
@@ -237,7 +237,7 @@ MR:["Mauritania","Nouakchott","Arabic","Pulaar, Soninke, Wolof, French","Salam (
  "Mint tea is served in three rounds — each one a little sweeter."]],
 MU:["Mauritius","Port Louis","Mauritian Creole","English, French, Bhojpuri","Bonzour (Creole)",1.3,[
  "The dodo bird lived only on Mauritius before it went extinct in the 1600s.",
- "The Seven Coloured Earths are sand dunes with stripes of red, purple, blue and yellow.",
+ "The Seven Coloured Earths are sand dunes with stripes of red, purple, blue, and yellow.",
  "Near Le Morne, sand flowing off the island’s edge underwater looks like an “underwater waterfall.”",
  "Sega is a joyful music and dance style that is on UNESCO’s list of cultural treasures.",
  "Mauritius is surrounded by coral reefs and lagoons.",
@@ -246,7 +246,7 @@ MA:["Morocco","Rabat","Arabic and Tamazight (Berber)","French, Moroccan Arabic (
  "The University of al-Qarawiyyin in Fez, founded in 859, is often called the oldest university still running.",
  "Chefchaouen is a mountain town where almost every building is painted blue.",
  "Mount Toubkal in the Atlas Mountains is the highest peak in North Africa.",
- "The Jemaa el-Fnaa square in Marrakesh is full of storytellers, musicians and food stalls.",
+ "The Jemaa el-Fnaa square in Marrakesh is full of storytellers, musicians, and food stalls.",
  "A tagine is both a cone-shaped clay pot and the stew cooked in it.",
  "In 2022, Morocco became the first African team to reach a World Cup semifinal.",
  "Morocco was one of the first countries to recognize the United States, in 1777."]],
@@ -269,7 +269,7 @@ NE:["Niger","Niamey","Hausa","French, Zarma, Fula, Tamasheq","Sannu (Hausa)",27,
  "The Aïr Mountains and Ténéré Desert make up one of Africa’s largest protected areas.",
  "The mosque in Agadez has a tall mud-brick tower that is a UNESCO site.",
  "The Ténéré Tree was once the loneliest tree in the world — the only tree for over 400 km (250 miles).",
- "W National Park is shared by Niger, Benin and Burkina Faso.",
+ "W National Park is shared by Niger, Benin, and Burkina Faso.",
  "At the Gerewol festival, Wodaabe men paint their faces and dance to impress."]],
 NG:["Nigeria","Abuja","English","Hausa, Yoruba, Igbo, and over 500 others","Bawo ni (Yoruba)",230,[
  "Nigeria has more people than any other country in Africa.",
@@ -299,7 +299,7 @@ SN:["Senegal","Dakar","French","Wolof, Pulaar, Serer","Nanga def (Wolof)",18.5,[
  "The African Renaissance Monument in Dakar is taller than the Statue of Liberty.",
  "“Teranga” is the Wolof word for hospitality, and it is a big part of Senegalese culture.",
  "Thieboudienne, a dish of fish and rice, is on UNESCO’s list of cultural treasures."]],
-SC:["Seychelles","Victoria","Seychellois Creole, English and French","","Bonzour (Creole)",0.12,[
+SC:["Seychelles","Victoria","Seychellois Creole, English, and French","","Bonzour (Creole)",0.12,[
  "Seychelles is made up of 115 islands in the Indian Ocean.",
  "The coco de mer palm has the largest seed of any plant in the world.",
  "Aldabra Atoll is home to about 100,000 giant tortoises.",
@@ -320,12 +320,12 @@ SO:["Somalia","Mogadishu","Somali and Arabic","English, Italian","Salaan (Somali
  "Somalia is sometimes called a “nation of poets” because poetry is so important there.",
  "Frankincense, a sweet-smelling tree sap, has been harvested in Somalia for thousands of years.",
  "Somali began being written with the Latin alphabet in 1972."]],
-ZA:["South Africa","Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)","Zulu (most spoken at home)","Xhosa, Afrikaans, English, Sepedi and 7 more official languages","Sawubona (Zulu)",63,[
+ZA:["South Africa","Pretoria (executive), Cape Town (legislative), Bloemfontein (judicial)","Zulu (most spoken at home)","Xhosa, Afrikaans, English, Sepedi, and 7 more official languages","Sawubona (Zulu)",63,[
  "South Africa has three capital cities, each for a different branch of government.",
  "Table Mountain in Cape Town has a flat top and is often covered by a “tablecloth” of clouds.",
  "Nelson Mandela was imprisoned on Robben Island for 18 years before becoming president.",
  "The world’s first human heart transplant was done in Cape Town in 1967.",
- "Kruger National Park is home to the “Big Five”: lions, leopards, rhinos, elephants and buffalo.",
+ "Kruger National Park is home to the “Big Five”: lions, leopards, rhinos, elephants, and buffalo.",
  "African penguins live on Boulders Beach near Cape Town.",
  "South Africa has 12 official languages, including sign language."]],
 SS:["South Sudan","Juba","English","Juba Arabic, Dinka, Nuer","Hello (English)",11.5,[

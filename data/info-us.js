@@ -6,7 +6,7 @@ AL:["Alabama","Montgomery","The Yellowhammer State",1819,22,"Yellowhammer (north
  "Helen Keller was born in Tuscumbia, Alabama.",
  "The U.S. Space & Rocket Center has a real Saturn V moon rocket on display.",
  "Mobile, Alabama, held the first Mardi Gras celebration in what is now the United States.",
- "Alabama has more kinds of freshwater fish, snails and mussels than almost any other state."]],
+ "Alabama has more kinds of freshwater fish, snails, and mussels than almost any other state."]],
 AK:["Alaska","Juneau","The Last Frontier",1959,49,"Willow ptarmigan",0.74,[
  "Alaska is the largest state — more than twice the size of Texas.",
  "Denali is the tallest mountain in North America, at 6,190 meters (20,310 feet).",
@@ -31,7 +31,7 @@ AR:["Arkansas","Little Rock","The Natural State",1836,25,"Northern mockingbird",
 CA:["California","Sacramento","The Golden State",1850,31,"California quail",39,[
  "California has more people than any other state.",
  "Redwood trees in California are the tallest trees on Earth.",
- "Death Valley is the hottest, driest and lowest place in North America.",
+ "Death Valley is the hottest, driest, and lowest place in North America.",
  "The 1848 discovery of gold started the California Gold Rush.",
  "Hollywood, the center of the movie industry, is in Los Angeles.",
  "Mount Whitney, the tallest peak in the lower 48 states, is less than 150 km (90 miles) from Death Valley.",
@@ -126,7 +126,7 @@ LA:["Louisiana","Baton Rouge","The Pelican State",1812,18,"Brown pelican",4.6,[
  "Mardi Gras in New Orleans is famous for parades and beads.",
  "Louisiana has about 2 million wild alligators — more than any other state.",
  "The Mississippi River flows into the Gulf of Mexico in Louisiana.",
- "Gumbo, jambalaya and beignets are famous Louisiana foods."]],
+ "Gumbo, jambalaya, and beignets are famous Louisiana foods."]],
 ME:["Maine","Augusta","The Pine Tree State",1820,23,"Black-capped chickadee",1.4,[
  "Maine catches more lobster than any other state.",
  "Cadillac Mountain in Acadia National Park is one of the first places in the U.S. to see the sunrise for part of the year.",
@@ -150,7 +150,7 @@ MA:["Massachusetts","Boston","The Bay State",1788,6,"Black-capped chickadee",7,[
  "The chocolate chip cookie was invented in Whitman, Massachusetts."]],
 MI:["Michigan","Lansing","The Great Lakes State",1837,26,"American robin",10,[
  "Michigan touches four of the five Great Lakes.",
- "Detroit is called the “Motor City” — Ford, GM and Chrysler started there.",
+ "Detroit is called the “Motor City” — Ford, GM, and Chrysler started there.",
  "Michigan is made of two peninsulas connected by the Mackinac Bridge.",
  "Cars are not allowed on Mackinac Island — people use horses and bicycles.",
  "No matter where you are in Michigan, you’re never more than about 137 km (85 miles) from a Great Lake.",
@@ -223,7 +223,7 @@ NY:["New York","Albany","The Empire State",1788,11,"Eastern bluebird",19.6,[
  "The Statue of Liberty stands in New York Harbor.",
  "Niagara Falls is on the border between New York and Canada.",
  "New York City was the first capital of the United States under the Constitution.",
- "The Adirondack Park is larger than Yellowstone, Yosemite, Glacier and the Grand Canyon parks combined.",
+ "The Adirondack Park is larger than Yellowstone, Yosemite, Glacier, and the Grand Canyon parks combined.",
  "Over 400 languages are spoken in New York City."]],
 NC:["North Carolina","Raleigh","The Tar Heel State",1789,12,"Northern cardinal",11,[
  "The Wright brothers made the first airplane flight at Kitty Hawk in 1903.",

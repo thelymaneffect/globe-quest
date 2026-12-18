@@ -4,7 +4,7 @@ Object.assign(window.INFO, {
 AL:["Albania","Tirana","Albanian","Greek, Italian","Përshëndetje (Albanian)",2.4,[
  "Albania has hundreds of thousands of small concrete bunkers built in the 1900s.",
  "Albanians nod their heads to mean “no” and shake them to mean “yes.”",
- "Butrint is an ancient city with Greek, Roman and Venetian ruins.",
+ "Butrint is an ancient city with Greek, Roman, and Venetian ruins.",
  "Berat is called the “City of a Thousand Windows” because of its white Ottoman houses.",
  "The Albanian name for the country, Shqipëria, is often explained as “land of eagles,” and a double-headed eagle is on the flag.",
  "The Albanian Riviera has clear blue water along the Ionian Sea."]],
@@ -29,14 +29,14 @@ BY:["Belarus","Minsk","Belarusian and Russian","","Vitaju (Belarusian)",9.1,[
  "Mir Castle and Nesvizh Castle are UNESCO World Heritage Sites.",
  "Potatoes are so popular that Belarus has hundreds of potato dishes, like draniki pancakes.",
  "Belarus is a landlocked country."]],
-BE:["Belgium","Brussels","Dutch, French and German","","Hallo / Bonjour (Dutch / French)",11.8,[
- "Belgium has three official languages: Dutch, French and German.",
+BE:["Belgium","Brussels","Dutch, French, and German","","Hallo / Bonjour (Dutch / French)",11.8,[
+ "Belgium has three official languages: Dutch, French, and German.",
  "Brussels is home to the headquarters of the European Union.",
- "Belgium is famous for its chocolate, waffles and fries.",
+ "Belgium is famous for its chocolate, waffles, and fries.",
  "The Smurfs and Tintin both come from Belgian comic creators.",
  "The Atomium in Brussels is a giant model of an iron crystal, 165 billion times bigger.",
  "Belgium is about the same size as the U.S. state of Maryland."]],
-BA:["Bosnia and Herzegovina","Sarajevo","Bosnian, Croatian and Serbian","","Zdravo (Bosnian)",3.2,[
+BA:["Bosnia and Herzegovina","Sarajevo","Bosnian, Croatian, and Serbian","","Zdravo (Bosnian)",3.2,[
  "The Old Bridge (Stari Most) in Mostar is a famous stone arch bridge where divers jump into the river.",
  "Sarajevo hosted the Winter Olympics in 1984.",
  "Kravica Waterfall is a wide horseshoe of falls with a swimming pool below.",
@@ -165,7 +165,7 @@ LT:["Lithuania","Vilnius","Lithuanian","Russian, Polish","Labas (Lithuanian)",2.
  "Basketball is Lithuania’s favorite sport.",
  "Trakai Island Castle is a red brick castle on an island in a lake.",
  "Some calculations place the geographic center of Europe in Lithuania."]],
-LU:["Luxembourg","Luxembourg City","Luxembourgish, French and German","","Moien (Luxembourgish)",0.67,[
+LU:["Luxembourg","Luxembourg City","Luxembourgish, French, and German","","Moien (Luxembourgish)",0.67,[
  "Luxembourg is one of the smallest countries in Europe.",
  "Luxembourg is the only Grand Duchy left in the world.",
  "In 2020, Luxembourg became the first country to make all public transportation free.",
@@ -177,7 +177,7 @@ MT:["Malta","Valletta","Maltese and English","Italian","Bongu (Maltese)",0.55,[
  "Valletta is one of the smallest capital cities in the European Union.",
  "Maltese is the only official language of the EU that comes from Arabic and is written in the Latin alphabet.",
  "The Knights of St. John ruled Malta for over 250 years.",
- "Malta is made of three main islands: Malta, Gozo and Comino.",
+ "Malta is made of three main islands: Malta, Gozo, and Comino.",
  "The Blue Lagoon on Comino has crystal-clear water."]],
 MD:["Moldova","Chișinău","Romanian","Russian, Gagauz, Ukrainian","Bună (Romanian)",2.4,[
  "Moldova has one of the largest wine cellars in the world, Mileștii Mici, with about 200 km (120 miles) of tunnels.",
@@ -293,7 +293,7 @@ SE:["Sweden","Stockholm","Swedish","Finnish, Sámi, Meänkieli","Hej (Swedish)",
  "Pippi Longstocking was created by Swedish author Astrid Lindgren.",
  "Sweden has a law called “allemansrätten” that lets everyone hike and camp in nature.",
  "IKEA, the furniture store, comes from Sweden."]],
-CH:["Switzerland","Bern","German, French, Italian and Romansh","","Grüezi (Swiss German)",9,[
+CH:["Switzerland","Bern","German, French, Italian, and Romansh","","Grüezi (Swiss German)",9,[
  "Switzerland has four official languages.",
  "The Matterhorn is one of the most famous mountains in the Alps.",
  "Switzerland has stayed neutral in wars for over 200 years.",
@@ -308,20 +308,20 @@ UA:["Ukraine","Kyiv","Ukrainian","Russian, Crimean Tatar","Pryvit (Ukrainian)",3
  "Saint Sophia’s Cathedral in Kyiv is over 1,000 years old.",
  "The Tunnel of Love in Klevan is a railway track covered by an arch of green trees."]],
 GB:["United Kingdom","London","English","Welsh, Scottish Gaelic, Irish","Hello (English)",69,[
- "The UK is made of four countries: England, Scotland, Wales and Northern Ireland.",
+ "The UK is made of four countries: England, Scotland, Wales, and Northern Ireland.",
  "Big Ben is the nickname of the great bell in the clock tower at the Houses of Parliament.",
  "Stonehenge is a ring of giant standing stones about 5,000 years old.",
  "The London Underground, opened in 1863, was the first underground railway in the world.",
  "William Shakespeare, maybe the most famous writer in English, was born in England.",
  "Scotland’s national animal is the unicorn.",
- "Soccer, rugby, tennis and cricket were all developed in Britain."]],
+ "Soccer, rugby, tennis, and cricket were all developed in Britain."]],
 VA:["Vatican City","Vatican City","Italian and Latin","","Ciao (Italian)",0.0008,[
  "Vatican City is the smallest country in the world — smaller than many shopping malls.",
  "It is the home of the Pope, the leader of the Catholic Church.",
  "Michelangelo painted the ceiling of the Sistine Chapel, standing on high scaffolding for four years.",
  "St. Peter’s Basilica is one of the largest churches in the world.",
  "The Swiss Guard, in striped uniforms, has protected the Pope since 1506.",
- "The Vatican has its own post office, radio station and even an ATM with instructions in Latin."]],
+ "The Vatican has its own post office, radio station, and even an ATM with instructions in Latin."]],
 GL:["Greenland","Nuuk","Greenlandic","Danish","Aluu (Greenlandic)",0.057,[
  "Greenland is the largest island in the world that isn’t a continent.",
  "About 80 percent of Greenland is covered by an ice sheet up to 3 km (2 miles) thick.",
