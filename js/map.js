@@ -1,4 +1,4 @@
-/* Lyman Learning: Globe Quest — map renderer (2D map + 3D globe on one canvas) */
+/* Lyman Learning: Globe Conquest — map renderer (2D map + 3D globe on one canvas) */
 (function () {
   const R_KM = 6371;
   const COL = {

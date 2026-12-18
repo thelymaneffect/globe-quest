@@ -1,4 +1,4 @@
-/* Lyman Learning: Globe Quest Geography Game — game logic & UI */
+/* Lyman Learning: Globe Conquest Geography Game — game logic & UI */
 (function () {
   'use strict';
   const $ = (s) => document.querySelector(s);
@@ -383,11 +383,11 @@
     { name: 'Equal-area map', make: () => d3.geoEqualEarth(),
       text: 'Shows every country at its <b>true size</b> compared to the others. Look how small Greenland really is next to Africa! Shapes get a little squished, but the sizes are fair, so it is great for <b>comparing sizes</b>.' },
     { name: 'Compromise map', make: () => d3.geoNaturalEarth1(),
-      text: '<b>Balances size and shape</b>, so nothing looks too stretched or too squished. Nothing is perfect, but everything is close. Atlases and wall maps often use this kind, and it is the <b>2D Map</b> in Globe Quest.' },
+      text: '<b>Balances size and shape</b>, so nothing looks too stretched or too squished. Nothing is perfect, but everything is close. Atlases and wall maps often use this kind, and it is the <b>2D Map</b> in Globe Conquest.' },
     { name: 'Grid map (equirectangular)', make: () => d3.geoEquirectangular(),
       text: 'The lines of <b>latitude and longitude</b> make perfect squares. It is the simplest world map to make, so computers use it for <b>satellite pictures and weather maps</b>. Places near the poles get stretched sideways.' },
     { name: 'Globe view (orthographic)', make: () => d3.geoOrthographic().rotate([-20, -10]),
-      text: 'Shows Earth the way it looks <b>from space</b>. Shapes and sizes are right near the middle, but you can only see <b>half of the world</b> at a time. This is the <b>3D Globe</b> in Globe Quest.' },
+      text: 'Shows Earth the way it looks <b>from space</b>. Shapes and sizes are right near the middle, but you can only see <b>half of the world</b> at a time. This is the <b>3D Globe</b> in Globe Conquest.' },
     { name: 'Polar map (azimuthal equidistant)', make: () => d3.geoAzimuthalEquidistant().rotate([0, -90]).clipAngle(150),
       text: 'Looks straight down on the <b>North Pole</b>. <b>Distances and directions from the center</b> are correct, so pilots use maps like this to plan flights over the Arctic. The <b>United Nations flag</b> uses one.' }
   ];

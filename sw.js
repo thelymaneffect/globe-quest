@@ -1,4 +1,4 @@
-/* Lyman Learning: Globe Quest — offline / airplane-mode support (service worker).
+/* Lyman Learning: Globe Conquest — offline / airplane-mode support (service worker).
    On install it saves EVERY file the game needs (listed in js/offline-files.js), so the game
    plays with no internet at all. After that, files are served from the saved copy. When a new
    version is published (a new version name in offline-files.js), all of it is saved at once and swapped in. */
@@ -17,7 +17,8 @@ async function saveAll() {
 self.addEventListener('install', (e) => { e.waitUntil(saveAll().then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k !== VERSION) await caches.delete(k);
+    // Only clear this game's own old copies: every Lyman Learning game shares this web address.
+    for (const k of await caches.keys()) if (/^lyman-(gq|wd)-/.test(k) && k !== VERSION) await caches.delete(k);
     await self.clients.claim();
   })());
 });
